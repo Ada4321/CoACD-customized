@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/main.dir/src/btConvexHull/btAlignedAllocator.cpp.o"
+  "CMakeFiles/main.dir/src/btConvexHull/btAlignedAllocator.cpp.o.d"
+  "CMakeFiles/main.dir/src/btConvexHull/btConvexHullComputer.cpp.o"
+  "CMakeFiles/main.dir/src/btConvexHull/btConvexHullComputer.cpp.o.d"
+  "CMakeFiles/main.dir/src/clip.cpp.o"
+  "CMakeFiles/main.dir/src/clip.cpp.o.d"
+  "CMakeFiles/main.dir/src/cost.cpp.o"
+  "CMakeFiles/main.dir/src/cost.cpp.o.d"
+  "CMakeFiles/main.dir/src/io.cpp.o"
+  "CMakeFiles/main.dir/src/io.cpp.o.d"
+  "CMakeFiles/main.dir/src/main.cpp.o"
+  "CMakeFiles/main.dir/src/main.cpp.o.d"
+  "CMakeFiles/main.dir/src/manifold/BVH.cpp.o"
+  "CMakeFiles/main.dir/src/manifold/BVH.cpp.o.d"
+  "CMakeFiles/main.dir/src/manifold/IO_p.cc.o"
+  "CMakeFiles/main.dir/src/manifold/IO_p.cc.o.d"
+  "CMakeFiles/main.dir/src/manifold/Intersection.cpp.o"
+  "CMakeFiles/main.dir/src/manifold/Intersection.cpp.o.d"
+  "CMakeFiles/main.dir/src/manifold/Manifold_p.cc.o"
+  "CMakeFiles/main.dir/src/manifold/Manifold_p.cc.o.d"
+  "CMakeFiles/main.dir/src/manifold/Octree_p.cc.o"
+  "CMakeFiles/main.dir/src/manifold/Octree_p.cc.o.d"
+  "CMakeFiles/main.dir/src/manifold/model.cpp.o"
+  "CMakeFiles/main.dir/src/manifold/model.cpp.o.d"
+  "CMakeFiles/main.dir/src/model_obj.cpp.o"
+  "CMakeFiles/main.dir/src/model_obj.cpp.o.d"
+  "CMakeFiles/main.dir/src/process.cpp.o"
+  "CMakeFiles/main.dir/src/process.cpp.o.d"
+  "CMakeFiles/main.dir/src/quickhull/QuickHull.cpp.o"
+  "CMakeFiles/main.dir/src/quickhull/QuickHull.cpp.o.d"
+  "CMakeFiles/main.dir/src/shape.cpp.o"
+  "CMakeFiles/main.dir/src/shape.cpp.o.d"
+  "CMakeFiles/main.dir/src/sobol.cpp.o"
+  "CMakeFiles/main.dir/src/sobol.cpp.o.d"
+  "main"
+  "main.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/main.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

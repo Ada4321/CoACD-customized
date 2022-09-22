@@ -1,0 +1,3 @@
+/mnt/partition2/projects/CoACD/build/CMakeFiles/main.dir
+/mnt/partition2/projects/CoACD/build/CMakeFiles/edit_cache.dir
+/mnt/partition2/projects/CoACD/build/CMakeFiles/rebuild_cache.dir
