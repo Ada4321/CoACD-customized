@@ -67,14 +67,15 @@ void SaveOBJS(const string foldername, vector<Model> parts, Params &params)
     for (int n = 0; n < (int)parts.size(); n++)
     {
         string num = to_string(n);
-        string idx = string(n_zero - num.length(), '0') + num;
+        //string idx = string(n_zero - num.length(), '0') + num;
         // ofstream os(foldername + "/" + filename + "_" + idx + ".obj");
 
         // std::filesystem::create_directory(foldername);
         string cmd = "mkdir -p " + foldername;
         std::system(cmd.c_str());
 
-        ofstream os(foldername + "/" + idx + ".obj");
+        //ofstream os(foldername + "/" + idx + ".obj");
+        ofstream os(foldername + "/" + "coacd_convex_piece_" + num + ".obj");
         for (int i = 0; i < (int)parts[n].points.size(); ++i)
         {
             os << "v " << parts[n].points[i][0] << " " << parts[n].points[i][1] << " " << parts[n].points[i][2] << "\n";
